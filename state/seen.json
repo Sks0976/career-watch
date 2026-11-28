@@ -1586,18 +1586,18 @@
   }
  },
  "failures": {
-  "Adobe": 30,
-  "Autodesk": 4,
-  "Cisco": 31,
-  "HPE": 31,
-  "Intel": 10,
-  "Mastercard": 11,
-  "Nvidia": 31,
-  "PayPal": 10,
-  "Salesforce": 3,
-  "Target": 31,
-  "Visa": 2,
-  "Walmart": 1,
-  "Workday": 2
+  "Adobe": 31,
+  "Autodesk": 5,
+  "Cisco": 32,
+  "HPE": 32,
+  "Intel": 11,
+  "Mastercard": 12,
+  "Nvidia": 32,
+  "PayPal": 11,
+  "Salesforce": 4,
+  "Target": 32,
+  "Visa": 3,
+  "Walmart": 2,
+  "Workday": 3
  }
 }
