@@ -443,6 +443,7 @@
    "10615646": "2026-11-29",
    "10615778": "2026-11-29",
    "10615779": "2026-11-29",
+   "10616176": "2026-11-29",
    "3100855": "2026-10-21",
    "3120411": "2026-11-04",
    "3122817": "2026-11-29",
@@ -1578,16 +1579,18 @@
   }
  },
  "failures": {
-  "Adobe": 32,
-  "Autodesk": 6,
-  "Cisco": 33,
-  "HPE": 33,
-  "Intel": 12,
-  "Mastercard": 13,
-  "Nvidia": 33,
-  "PayPal": 12,
-  "Salesforce": 5,
-  "Target": 33,
-  "Walmart": 3
+  "Adobe": 33,
+  "Autodesk": 7,
+  "Cisco": 34,
+  "HPE": 34,
+  "Intel": 13,
+  "Mastercard": 14,
+  "Nvidia": 34,
+  "PayPal": 13,
+  "Salesforce": 6,
+  "Target": 34,
+  "Visa": 1,
+  "Walmart": 4,
+  "Workday": 1
  }
 }
