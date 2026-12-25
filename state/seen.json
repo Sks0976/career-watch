@@ -1489,17 +1489,17 @@
   "Workday": {}
  },
  "failures": {
-  "Adobe": 22,
-  "Autodesk": 8,
-  "Cisco": 17,
-  "HPE": 95,
-  "Intel": 5,
-  "JPMorgan Chase": 4,
-  "Mastercard": 12,
-  "Nvidia": 95,
-  "PayPal": 1,
-  "Target": 1,
-  "Walmart": 18,
-  "Workday": 24
+  "Adobe": 23,
+  "Autodesk": 9,
+  "Cisco": 18,
+  "HPE": 96,
+  "Intel": 6,
+  "JPMorgan Chase": 5,
+  "Mastercard": 13,
+  "Nvidia": 96,
+  "PayPal": 2,
+  "Visa": 1,
+  "Walmart": 19,
+  "Workday": 25
  }
 }
